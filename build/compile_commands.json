@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/main.cpp.o -c /home/danyl/Projects/StructViz/src/main.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/main.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/shader.cpp.o -c /home/danyl/Projects/StructViz/src/shader.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/shader.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/shader.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/sphere.cpp.o -c /home/danyl/Projects/StructViz/src/sphere.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/sphere.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/sphere.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/cylinder.cpp.o -c /home/danyl/Projects/StructViz/src/cylinder.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/cylinder.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/cylinder.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/tree.cpp.o -c /home/danyl/Projects/StructViz/src/tree.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/tree.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/tree.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/list.cpp.o -c /home/danyl/Projects/StructViz/src/list.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/list.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/list.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/array.cpp.o -c /home/danyl/Projects/StructViz/src/array.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/array.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/array.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/textRenderer.cpp.o -c /home/danyl/Projects/StructViz/src/textRenderer.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/textRenderer.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/textRenderer.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/cube.cpp.o -c /home/danyl/Projects/StructViz/src/cube.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/cube.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/cube.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/benchMark.cpp.o -c /home/danyl/Projects/StructViz/src/benchMark.cpp",
+  "file": "/home/danyl/Projects/StructViz/src/benchMark.cpp",
+  "output": "CMakeFiles/StructViz.dir/src/benchMark.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/cc -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/treeLib.c.o -c /home/danyl/Projects/StructViz/src/treeLib.c",
+  "file": "/home/danyl/Projects/StructViz/src/treeLib.c",
+  "output": "CMakeFiles/StructViz.dir/src/treeLib.c.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/cc -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/src/listLib.c.o -c /home/danyl/Projects/StructViz/src/listLib.c",
+  "file": "/home/danyl/Projects/StructViz/src/listLib.c",
+  "output": "CMakeFiles/StructViz.dir/src/listLib.c.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/imgui.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/imgui.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/imgui.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/imgui_draw.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/imgui_draw.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/imgui_tables.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/imgui_tables.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/imgui_widgets.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/imgui_widgets.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/backends/imgui_impl_glfw.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/backends/imgui_impl_glfw.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/backends/imgui_impl_glfw.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/danyl/Projects/StructViz/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/implot/implot.cpp.o -c /home/danyl/Projects/StructViz/external/implot/implot.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/implot/implot.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/implot/implot.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/c++ -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/implot/implot_items.cpp.o -c /home/danyl/Projects/StructViz/external/implot/implot_items.cpp",
+  "file": "/home/danyl/Projects/StructViz/external/implot/implot_items.cpp",
+  "output": "CMakeFiles/StructViz.dir/external/implot/implot_items.cpp.o"
+},
+{
+  "directory": "/home/danyl/Projects/StructViz/build",
+  "command": "/usr/bin/cc -DTREE_VISUALIZER_SOURCE_DIR=\\\"/home/danyl/Projects/StructViz\\\" -I/home/danyl/Projects/StructViz/include -I/home/danyl/Projects/StructViz/external/imgui -I/home/danyl/Projects/StructViz/external/implot -I/home/danyl/Projects/StructViz/external/glad/include -isystem /usr/include/freetype2  -o CMakeFiles/StructViz.dir/external/glad/src/glad.c.o -c /home/danyl/Projects/StructViz/external/glad/src/glad.c",
+  "file": "/home/danyl/Projects/StructViz/external/glad/src/glad.c",
+  "output": "CMakeFiles/StructViz.dir/external/glad/src/glad.c.o"
+}
+]

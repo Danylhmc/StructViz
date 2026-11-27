@@ -1,0 +1,3 @@
+/home/danyl/Projects/StructViz/build/CMakeFiles/StructViz.dir
+/home/danyl/Projects/StructViz/build/CMakeFiles/edit_cache.dir
+/home/danyl/Projects/StructViz/build/CMakeFiles/rebuild_cache.dir

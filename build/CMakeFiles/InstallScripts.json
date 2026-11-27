@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/danyl/Projects/StructViz/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
